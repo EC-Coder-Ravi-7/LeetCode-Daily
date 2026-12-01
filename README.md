@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1352-product-of-the-last-k-numbers) |
 | [1406-stone-game-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1510-stone-game-iv) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -554,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3312-sorted-gcd-pair-queries) |
@@ -565,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -710,4 +714,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
