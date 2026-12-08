@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2256-minimum-average-difference](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1872-stone-game-viii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3364-minimum-positive-sum-subarray) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3699-number-of-zigzag-arrays-i) |
