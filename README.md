@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1386-cinema-seat-allocation) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2747-count-zero-request-servers) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
