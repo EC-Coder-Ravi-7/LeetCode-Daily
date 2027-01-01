@@ -487,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -849,4 +850,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/EC-Coder-Ravi-7/LeetCode-Daily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
